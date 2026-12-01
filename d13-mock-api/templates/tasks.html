@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block content %}
+<h2 style="margin-top:0;color:var(--navy)">Tasks</h2>
+<div class="card">
+  <table>
+    <thead>
+      <tr><th>ID</th><th>Priority</th><th>Title</th><th>Lead</th><th>Assignee</th><th>Due</th><th>Status</th><th>Created by</th></tr>
+    </thead>
+    <tbody>
+    {% for t in tasks %}
+      <tr>
+        <td class="mono">{{ t.task_id }}</td>
+        <td><span class="badge {{ t.priority }}">{{ t.priority }}</span></td>
+        <td>{{ t.title }}</td>
+        <td>{% if t.lead_id %}<a href="/leads/{{ t.lead_id }}">{{ t.lead_id }}</a>{% else %}—{% endif %}</td>
+        <td>{{ t.assignee }}</td>
+        <td class="mono">{{ t.due_at or '—' }}</td>
+        <td>{{ t.status }}</td>
+        <td class="mono">{{ t.created_by }}</td>
+      </tr>
+    {% else %}
+      <tr><td colspan="8" class="muted">No tasks</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}

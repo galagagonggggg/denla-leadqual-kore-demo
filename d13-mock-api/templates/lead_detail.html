@@ -1,0 +1,74 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="toolbar">
+  <div>
+    <div class="muted"><a href="/leads">← Leads</a></div>
+    <h2 style="margin:4px 0 0;color:var(--navy)">{{ lead.lead_id }} · {{ lead.parent_name }}</h2>
+  </div>
+  {% if lead.grade %}<span class="badge {{ lead.grade }}">{{ lead.grade }} {{ lead.score }}</span>{% endif %}
+</div>
+
+<div class="grid cols-2">
+  <div class="card stack">
+    <h2>Profile</h2>
+    <div><strong>Child:</strong> {{ lead.child_name }} · DOB {{ lead.child_dob or '—' }}</div>
+    <div><strong>Programme:</strong> {{ lead.programme }} · {{ lead.year_group or '—' }} · start {{ lead.preferred_start or '—' }}</div>
+    <div><strong>Area:</strong> {{ lead.district or '—' }}, {{ lead.province or '—' }}</div>
+    <div><strong>Mobile:</strong> {{ lead.mobile_no }} · <strong>Email:</strong> {{ lead.email or '—' }}</div>
+    <div><strong>Budget:</strong> {{ lead.budget_per_year_thb or '—' }} · <strong>Bus:</strong> {{ lead.needs_school_bus or '—' }}</div>
+    <div><strong>Source:</strong> {{ lead.source }} {% if lead.source_event_id %}({{ lead.source_event_id }}){% endif %}</div>
+    <div><strong>Status:</strong> {{ lead.status }} · <strong>Created by:</strong> {{ lead.created_by }}</div>
+    {% if lead.household_id %}<div><strong>Household:</strong> {{ lead.household_id }}</div>{% endif %}
+    {% if lead.duplicate_of %}<div><strong>Duplicate of:</strong> <a href="/leads/{{ lead.duplicate_of }}">{{ lead.duplicate_of }}</a></div>{% endif %}
+    {% if lead.flags %}<div><strong>Flags:</strong> {{ lead.flags }}</div>{% endif %}
+    {% if lead.notes %}<div><strong>Notes:</strong> {{ lead.notes }}</div>{% endif %}
+  </div>
+  <div class="card stack">
+    <h2>Scoring</h2>
+    <div><strong>Breakdown:</strong> <span class="mono">{{ lead.score_breakdown or '—' }}</span></div>
+    <div><strong>Offers:</strong> {{ lead.recommended_offers or '—' }}</div>
+    <div><strong>Next action:</strong> {{ lead.next_action or '—' }}</div>
+    <div><strong>Assigned to:</strong> {{ lead.assigned_to or '—' }}</div>
+    <div class="muted">Updated {{ lead.updated_at or lead.created_at }}</div>
+  </div>
+</div>
+
+<div class="grid cols-2" style="margin-top:14px">
+  <div class="card">
+    <h2>Activities</h2>
+    <table>
+      <thead><tr><th>When</th><th>Type</th><th>Outcome</th><th>Note</th></tr></thead>
+      <tbody>
+      {% for a in lead.activities %}
+        <tr>
+          <td class="mono">{{ a.activity_at }}</td>
+          <td>{{ a.activity_type }}</td>
+          <td>{{ a.outcome }}</td>
+          <td>{{ a.note }}</td>
+        </tr>
+      {% else %}
+        <tr><td colspan="4" class="muted">No activities</td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <div class="card">
+    <h2>Registrations</h2>
+    <table>
+      <thead><tr><th>ID</th><th>Event</th><th>Attendance</th><th>Via</th></tr></thead>
+      <tbody>
+      {% for r in lead.registrations %}
+        <tr>
+          <td class="mono">{{ r.registration_id }}</td>
+          <td>{{ r.event_id }}</td>
+          <td>{{ r.attendance }}</td>
+          <td>{{ r.registered_via }}</td>
+        </tr>
+      {% else %}
+        <tr><td colspan="4" class="muted">No registrations</td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}

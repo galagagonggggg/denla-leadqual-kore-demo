@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  {% if auto_refresh %}<meta http-equiv="refresh" content="5" />{% endif %}
+  <title>{{ title }}{% if active %} · {{ active }}{% endif %}</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>D13 – Denla Admissions (Mock)</h1>
+      <div class="meta">Rama 5 campus · auto-refresh 5s · API on /api</div>
+    </div>
+    <form method="post" action="/admin/reset" onsubmit="return confirm('Reset seed data? Tasks and AI-created leads will be cleared.');">
+      <button class="btn gold" type="submit">Reset demo data</button>
+    </form>
+  </header>
+  <nav class="nav">
+    <a href="/" class="{% if active == 'dashboard' %}active{% endif %}">Dashboard</a>
+    <a href="/leads" class="{% if active == 'leads' %}active{% endif %}">Leads</a>
+    <a href="/leads/new" class="{% if active == 'new' %}active{% endif %}">New lead</a>
+    <a href="/events" class="{% if active == 'events' %}active{% endif %}">Events</a>
+    <a href="/tasks" class="{% if active == 'tasks' %}active{% endif %}">Tasks</a>
+    <a href="/api-log" class="{% if active == 'api_log' %}active{% endif %}">API log</a>
+  </nav>
+  <main class="wrap">
+    {% block content %}{% endblock %}
+  </main>
+</body>
+</html>

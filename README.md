@@ -15,7 +15,7 @@
 ## Layout
 - `docs/` — `SOP.md` (build guide), `BRD.md`, `QA-Test-Script.md`, `BUILD_LOG.md`
 - `data/` — mock CSVs (+ `consolidated_leads_expected.csv` answer key)
-- `d13-mock-api/` — D13 mock app (FastAPI, port 8013, ngrok) — to be built
+- `d13-mock-api/` — D13 mock app (FastAPI, port 8013) — **running locally**; ngrok `https://although-lagoon-engaged.ngrok-free.dev`
 - `demo-page/` — static Web SDK page on the DBS background (GitHub Pages) — to be built
 - `.cursor/mcp.json`, `.mcp.json` — Kore.ai Arch MCP (`@koreai/arch-mcp-tools`)
 - `.cursor/skills/` — Arch build-guidance skills

@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="toolbar">
+  <h2 style="margin:0;color:var(--navy)">Leads ({{ leads|length }})</h2>
+  <a class="btn" href="/leads/new">New lead</a>
+</div>
+<form class="filters" method="get">
+  <input type="search" name="q" value="{{ q }}" placeholder="Search name / phone / id" />
+  <select name="programme">
+    <option value="">All programmes</option>
+    <option value="DLTS" {% if programme == 'DLTS' %}selected{% endif %}>DLTS</option>
+    <option value="KG" {% if programme == 'KG' %}selected{% endif %}>KG</option>
+  </select>
+  <select name="status">
+    <option value="">All statuses</option>
+    {% for s in ['New','Contacted','Tour registered','Tour attended','Qualified','Merged'] %}
+      <option value="{{ s }}" {% if status == s %}selected{% endif %}>{{ s }}</option>
+    {% endfor %}
+  </select>
+  <select name="grade">
+    <option value="">All grades</option>
+    {% for g in ['HOT','WARM','COLD','JUNK','DUPLICATE'] %}
+      <option value="{{ g }}" {% if grade == g %}selected{% endif %}>{{ g }}</option>
+    {% endfor %}
+  </select>
+  <button class="btn secondary" type="submit">Filter</button>
+</form>
+<div class="card">
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th><th>Parent</th><th>Child</th><th>Programme</th>
+        <th>Status</th><th>Grade</th><th>Source</th><th>Flags</th>
+      </tr>
+    </thead>
+    <tbody>
+    {% for lead in leads %}
+      <tr>
+        <td><a href="/leads/{{ lead.lead_id }}">{{ lead.lead_id }}</a></td>
+        <td>{{ lead.parent_name }}<div class="muted mono">{{ lead.mobile_no }}</div></td>
+        <td>{{ lead.child_name }}</td>
+        <td>{{ lead.programme }} · {{ lead.year_group or '—' }}</td>
+        <td>{{ lead.status }}</td>
+        <td>{% if lead.grade %}<span class="badge {{ lead.grade }}">{{ lead.grade }}{% if lead.score is not none %} {{ lead.score }}{% endif %}</span>{% else %}—{% endif %}</td>
+        <td>{{ lead.source }}</td>
+        <td>
+          {% if lead.duplicate_of %}<span class="badge DUPLICATE">DUPLICATE</span>{% endif %}
+          {% if lead.household_id %}<span class="badge SAME_FAMILY">SAME_FAMILY</span>{% endif %}
+          {% if lead.flags %}<span class="muted">{{ lead.flags }}</span>{% endif %}
+        </td>
+      </tr>
+    {% else %}
+      <tr><td colspan="8" class="muted">No leads</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}

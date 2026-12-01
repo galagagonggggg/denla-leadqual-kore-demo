@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="toolbar">
+  <h2 style="margin:0;color:var(--navy)">New lead (manual key-in)</h2>
+</div>
+{% if error %}
+  <div class="error">{{ error }}</div>
+{% endif %}
+<form method="post" class="card">
+  <div class="form-grid">
+    <div class="field"><label>Parent name *</label><input name="parent_name" required /></div>
+    <div class="field"><label>Mobile *</label><input name="mobile_no" required placeholder="081-998-7766" /></div>
+    <div class="field"><label>Child name *</label><input name="child_name" required /></div>
+    <div class="field"><label>Child DOB</label><input name="child_dob" placeholder="2022-03-05" /></div>
+    <div class="field">
+      <label>Programme *</label>
+      <select name="programme" required>
+        <option value="DLTS">DLTS</option>
+        <option value="KG">KG</option>
+      </select>
+    </div>
+    <div class="field"><label>Year group</label><input name="year_group" placeholder="Year 1" /></div>
+    <div class="field"><label>Preferred start</label><input name="preferred_start" placeholder="2027-08" /></div>
+    <div class="field"><label>District</label><input name="district" /></div>
+    <div class="field"><label>Province</label><input name="province" /></div>
+    <div class="field"><label>Email</label><input name="email" type="email" /></div>
+    <div class="field"><label>Budget / year (THB)</label><input name="budget_per_year_thb" /></div>
+    <div class="field">
+      <label>Needs school bus</label>
+      <select name="needs_school_bus"><option value="N">N</option><option value="Y">Y</option></select>
+    </div>
+    <div class="field"><label>Source</label><input name="source" value="Walk-in" /></div>
+  </div>
+  <div class="field"><label>Notes</label><textarea name="notes" rows="3" style="width:100%"></textarea></div>
+  <button class="btn" type="submit">Save lead</button>
+</form>
+{% endblock %}

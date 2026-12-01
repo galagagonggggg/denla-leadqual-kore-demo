@@ -1,0 +1,88 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="grid cols-4">
+  <div class="card">
+    <div class="stat">{{ summary.lead_count }}</div>
+    <div class="stat-label">Leads</div>
+  </div>
+  <div class="card">
+    <div class="stat">{{ summary.open_tasks }}</div>
+    <div class="stat-label">Open tasks</div>
+  </div>
+  <div class="card">
+    <div class="stat">{{ summary.by_grade.get('HOT', 0) }}</div>
+    <div class="stat-label">HOT graded</div>
+  </div>
+  <div class="card">
+    <div class="stat">{{ summary.by_programme.get('DLTS', 0) }} / {{ summary.by_programme.get('KG', 0) }}</div>
+    <div class="stat-label">DLTS / KG</div>
+  </div>
+</div>
+
+<div class="grid cols-2" style="margin-top:14px">
+  <div class="card">
+    <h2>By status</h2>
+    <table>
+      <thead><tr><th>Status</th><th>Count</th></tr></thead>
+      <tbody>
+      {% for k, v in summary.by_status.items() %}
+        <tr><td>{{ k }}</td><td>{{ v }}</td></tr>
+      {% else %}
+        <tr><td colspan="2" class="muted">No data</td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <div class="card">
+    <h2>By source</h2>
+    <table>
+      <thead><tr><th>Source</th><th>Count</th></tr></thead>
+      <tbody>
+      {% for k, v in summary.by_source.items() %}
+        <tr><td>{{ k }}</td><td>{{ v }}</td></tr>
+      {% else %}
+        <tr><td colspan="2" class="muted">No data</td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="grid cols-2" style="margin-top:14px">
+  <div class="card">
+    <h2>Open tasks</h2>
+    <table>
+      <thead><tr><th>Priority</th><th>Title</th><th>Lead</th></tr></thead>
+      <tbody>
+      {% for t in tasks %}
+        <tr>
+          <td><span class="badge {{ t.priority }}">{{ t.priority }}</span></td>
+          <td>{{ t.title }}</td>
+          <td>{% if t.lead_id %}<a href="/leads/{{ t.lead_id }}">{{ t.lead_id }}</a>{% else %}—{% endif %}</td>
+        </tr>
+      {% else %}
+        <tr><td colspan="3" class="muted">No open tasks</td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <div class="card">
+    <h2>Last 10 API calls</h2>
+    <table>
+      <thead><tr><th>When</th><th>Call</th><th>Status</th><th>ms</th></tr></thead>
+      <tbody>
+      {% for log in logs %}
+        <tr>
+          <td class="mono">{{ log.created_at }}</td>
+          <td class="mono">{{ log.method }} {{ log.path }}</td>
+          <td>{{ log.status }}</td>
+          <td>{{ log.ms }}</td>
+        </tr>
+      {% else %}
+        <tr><td colspan="4" class="muted">No API calls yet</td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}

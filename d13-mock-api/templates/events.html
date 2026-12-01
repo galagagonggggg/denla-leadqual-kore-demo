@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% block content %}
+<h2 style="margin-top:0;color:var(--navy)">Events</h2>
+{% for event in events %}
+  <div class="card" style="margin-bottom:14px">
+    <div class="toolbar">
+      <div>
+        <h3 style="margin:0">{{ event.event_id }} · {{ event.title_en }}</h3>
+        <div class="muted">{{ event.event_type }} · {{ event.event_date }} {{ event.start_time }}–{{ event.end_time }} · {{ event.status }}</div>
+      </div>
+      <div>
+        {% if event.capacity %}
+          <span class="badge">{{ event.registered }}/{{ event.capacity }} · seats left {{ event.seats_left }}</span>
+        {% else %}
+          <span class="badge">No capacity limit</span>
+        {% endif %}
+      </div>
+    </div>
+    <table>
+      <thead><tr><th>Reg</th><th>Lead</th><th>Parent</th><th>Attendees</th><th>Attendance</th><th>Action</th></tr></thead>
+      <tbody>
+      {% for r in regs[event.event_id] %}
+        <tr>
+          <td class="mono">{{ r.registration_id }}</td>
+          <td><a href="/leads/{{ r.lead_id }}">{{ r.lead_id }}</a></td>
+          <td>{{ r.parent_name }}</td>
+          <td>{{ r.attendees }}</td>
+          <td>{{ r.attendance }}{% if r.checked_in_at %} <span class="muted">({{ r.checked_in_at }})</span>{% endif %}</td>
+          <td>
+            {% if r.attendance != 'Attended' %}
+            <form method="post" action="/registrations/{{ r.registration_id }}/checkin" style="display:inline">
+              <input type="hidden" name="attendance" value="Attended" />
+              <button class="btn secondary" type="submit">Check in</button>
+            </form>
+            {% else %}
+              <span class="badge ok">Checked in</span>
+            {% endif %}
+            {% if r.attendance != 'No-show' %}
+            <form method="post" action="/registrations/{{ r.registration_id }}/checkin" style="display:inline">
+              <input type="hidden" name="attendance" value="No-show" />
+              <button class="btn secondary" type="submit">Mark no-show</button>
+            </form>
+            {% endif %}
+          </td>
+        </tr>
+      {% else %}
+        <tr><td colspan="6" class="muted">No registrations</td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+{% endfor %}
+{% endblock %}
