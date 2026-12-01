@@ -15,10 +15,10 @@
 ## Layout
 - `docs/` — `SOP.md` (build guide), `BRD.md`, `QA-Test-Script.md`, `BUILD_LOG.md`
 - `data/` — mock CSVs (+ `consolidated_leads_expected.csv` answer key)
-- `d13-mock/` — D13 mock app (FastAPI, port 8013, ngrok) — to be built
-- `web/parent-page/` — static Web SDK page on the DBS background (GitHub Pages) — to be built
+- `d13-mock-api/` — D13 mock app (FastAPI, port 8013, ngrok) — to be built
+- `demo-page/` — static Web SDK page on the DBS background (GitHub Pages) — to be built
 - `.cursor/mcp.json`, `.mcp.json` — Kore.ai Arch MCP (`@koreai/arch-mcp-tools`)
 - `.cursor/skills/` — Arch build-guidance skills
 
 ## Starter prompt (paste into Cursor)
-> Read docs/SOP.md and build the D13 mock app first, then the agents in Artemis using the Arch MCP, starting with the Admissions_Supervisor.
+> Read docs/SOP.md and follow its build order: build the D13 mock app first, then the Artemis agents using the Arch MCP.
