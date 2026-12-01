@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "packageVersion": "1.10.0",
+  "knowledgeSchemaVersion": "1",
+  "client": "claude",
+  "scope": "project",
+  "files": {
+    "SKILL.md": "f77eda49937b938d379cd3f22e3acf422f63fce1f117eb94f78f884b8d9cea48",
+    "agents/openai.yaml": "0e9582dfb06400430061d2b29cd8cd425367e0afedbeddeea5f9657d060e7fb9"
+  }
+}

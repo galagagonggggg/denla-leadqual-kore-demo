@@ -1,0 +1,9 @@
+﻿event_id,event_type,title_th,title_en,programme,campus,event_date,start_time,end_time,capacity,registered,status
+EVT-2611-WG,Booth,บูธโรงเรียน Central Westgate,Mall booth – Central Westgate,ALL,RAMA5,2026-11-15,11:00,19:00,,,Completed
+EVT-2611-OH,Open House,Open House พฤศจิกายน,November Open House,ALL,RAMA5,2026-11-21,09:00,13:00,120,96,Completed
+EVT-2611-ST28,School Tour,School Tour รอบเช้า 28 พ.ย.,School Tour 28 Nov (morning),ALL,RAMA5,2026-11-28,09:30,11:00,15,9,Completed
+EVT-2612-ST12,School Tour,School Tour รอบเช้า 12 ธ.ค.,School Tour 12 Dec (morning),ALL,RAMA5,2026-12-12,09:30,11:00,15,6,Open
+EVT-2612-XMAS,Event,Christmas Fair & Trial Class,Christmas Fair & Trial Class,DLTS,RAMA5,2026-12-19,10:00,14:00,80,31,Open
+EVT-2701-ST09,School Tour,School Tour รอบเช้า 9 ม.ค.,School Tour 9 Jan (morning),ALL,RAMA5,2027-01-09,09:30,11:00,15,2,Open
+EVT-2701-OHD,Open House,Open House DLTS มกราคม,DLTS Open House – January,DLTS,RAMA5,2027-01-16,09:00,13:00,120,18,Open
+EVT-2701-OHK,Open House,Open House อนุบาล มกราคม,KG Open House – January,KG,RAMA5,2027-01-23,09:00,12:00,120,25,Open

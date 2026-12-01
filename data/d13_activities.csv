@@ -1,0 +1,8 @@
+﻿activity_id,lead_id,activity_at,activity_type,by,outcome,note
+ACT-0001,D13-L-00101,2026-11-22 10:05,Call,kruja,Interested,ถามค่าเทอม Year 1 และรถรับส่ง
+ACT-0002,D13-L-00101,2026-11-25 14:30,Call,staff02,Interested,ส่งโบรชัวร์ทาง LINE แล้ว ผู้ปกครองถามเรื่องจุดรับรถอีกครั้ง
+ACT-0003,D13-L-00101,2026-11-27 16:10,Call,kruja,Hesitant,ยังลังเล — กังวลเรื่องรถรับส่งไม่ผ่านซอยบ้าน
+ACT-0004,D13-L-00101,2026-11-30 11:00,Call,kruja,Tour booked,จอง school tour 12 ธ.ค.
+ACT-0005,D13-L-00104,2026-11-28 11:15,Tour,kruja,Attended,มาดูโรงเรียนพร้อมคุณพ่อ สนใจสมัครรอบ พ.ค. 2027
+ACT-0006,D13-L-00106,2026-11-28 11:30,Tour,kruja,No-show,ไม่มาตามนัด ยังไม่ได้ติดต่อกลับ
+ACT-0007,D13-L-00105,2026-11-28 11:30,Tour,kruja,No-show,ไม่มาตามนัด

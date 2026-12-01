@@ -1,0 +1,13 @@
+﻿rule_id,criterion,condition,points,source
+R0a,Junk filter,"Invalid mobile (after normalising, not 10 digits starting 06/08/09) OR test/placeholder name/email","→ grade JUNK, score 0",Meeting notes (junk leads)
+R0b,Duplicate filter,"Same normalised mobile OR same email as an existing lead (any channel, any marketing round)","→ status DUPLICATE, merged into primary",Meeting notes / requirement (dup from different channel)
+R0c,Same family,"Same surname + same district, OR message names a sibling already in pipeline",→ link household_id; separate child lead; +5 bonus,Requirement (same family)
+R1,Location fit,"Rama5 catchment (Nonthaburi; Bangkok: Bang Phlat, Bang Sue, Taling Chan, Bangkok Noi, Chatuchak) = 20; other Bangkok = 10; outside Bangkok metro = 0 + flag OUT_OF_AREA",0–20,Meeting notes (outside BKK = likely not interested); catchment list = DEMO ASSUMPTION
+R2,Programme & age fit,"Year group identified and matches DOB, seats available ≥5 = 20; seats <5 (waitlist risk) = 10; unknown = 0",0–20,DEMO ASSUMPTION
+R3,Intake timing,Start ≤ 9 months from today = 20; 9–24 months = 10 (+OFF-EARLY); unknown = 0,0–20,Meeting notes (booking up to 2 yrs ahead)
+R4,Budget fit,Budget ≥ tuition = 15; within 15% below = 8; not stated = 5; >15% below = 0,0–15,Requirement (get budget)
+R5,Engagement / intent,"Attended tour/open house = 15; registered or explicitly asks for tour/visit = 10; specific question (fees, bus, curriculum) = 5; none = 0",0–15,Requirement (school tour / next event)
+R6,Source quality,"Offline (open house, booth, walk-in) = 10; online with name+mobile+email+child = 5; online incomplete = 0",0–10,Meeting notes (offline ~90% good vs online ~40%)
+G1,Grade HOT,score ≥ 80 → Kru Ja calls within 24h; invite School Tour; notify,,
+G2,Grade WARM,50–79 → AI nurture; invite Open House / Event; Kru Ja call within 3 days,,
+G3,Grade COLD,< 50 or OUT_OF_AREA → monthly nurture list; no call,,

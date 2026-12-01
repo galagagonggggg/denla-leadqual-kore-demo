@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "packageVersion": "1.10.0",
+  "knowledgeSchemaVersion": "1",
+  "client": "claude",
+  "scope": "project",
+  "files": {
+    "SKILL.md": "509dc6dc473802db60d8f3c295010ad4f3d09bb8f92ec119613857ba83f1de1f",
+    "agents/openai.yaml": "01df8236c3744c31532c008edc4cee97e09b3b9a8a54d34dcd1c6740e3cc4843",
+    "references/handoff-context.md": "90799ae6aa126f1cbcf401b59a7b082b9420239fe9d65d241139307438a5023f"
+  }
+}

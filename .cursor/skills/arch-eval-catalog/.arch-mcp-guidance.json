@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "packageVersion": "1.10.0",
+  "knowledgeSchemaVersion": "1",
+  "client": "claude",
+  "scope": "project",
+  "files": {
+    "SKILL.md": "0d922cf5a112f449abaad04d36aa96fe391271f46cc82b2736d0d284bcc595f2",
+    "agents/openai.yaml": "a305573b9930150d4f5a92553510da55dd207c227c5562194750eb01c385ff69",
+    "references/comprehensive-evals.md": "ee3fbbfd2bcbd4bcdf60450b9f931ffd26dd621f244ea3ec5bd063b4cde46185",
+    "references/scenario-families.md": "5f7c9a14b75800806bde3804cf6e08485c770380dd4bf7f1764cf060d62b420c"
+  }
+}

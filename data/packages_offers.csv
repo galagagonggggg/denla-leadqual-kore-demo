@@ -1,0 +1,7 @@
+﻿offer_code,offer_name_th,offer_name_en,applies_to,eligibility_rule,value_mock,source
+OFF-BUS,บริการรถรับส่ง (สาย ปิ่นเกล้า / ราชพฤกษ์ / บางใหญ่ / งามวงศ์วาน),School bus service (Pinklao / Ratchaphruek / Bang Yai / Ngamwongwan routes),ALL,needs_school_bus = Y or parent asks about transport,"≈ 4,500 THB/month",Meeting notes (school bus as example package)
+OFF-EARLY,จองล่วงหน้า ล็อกค่าเทอม,Early booking – tuition fee locked,KG,preferred_start ≥ 12 months ahead,Tuition fixed at booking-year rate,Meeting notes (booking 2 years ahead fixes fee for Thai programme)
+OFF-SIB,ส่วนลดพี่น้อง,Sibling discount,ALL,existing_family = Y or household has ≥2 children enquiring,5% on tuition of 2nd child,DEMO ASSUMPTION
+OFF-OHAPP,ยกเว้นค่าสมัครเมื่อสมัครภายใน 14 วันหลัง Open House/School Tour,Application fee waived if applying within 14 days of Open House / School Tour,ALL,attended event and applies ≤14 days,Application fee waived,DEMO ASSUMPTION
+OFF-EAL,โปรแกรม EAL สำหรับเด็กที่ภาษาอังกฤษยังไม่แข็งแรง,EAL (English as an Additional Language) support,DLTS,parent mentions English level / EAL,Included / assessed,DEMO ASSUMPTION
+OFF-TRIAL,ทดลองเรียน 1 วัน,Trial day,DLTS,Warm/Hot DLTS lead with Year 1+,Free,DEMO ASSUMPTION

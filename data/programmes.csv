@@ -1,0 +1,13 @@
+﻿programme_code,programme,campus,curriculum,year_group,year_group_th,dob_from,dob_to,intake,annual_tuition_thb_mock,seats_capacity,seats_available,ai_parent_chat_allowed,notes
+KG-PREK,KG,RAMA5,Thai Kindergarten programme,Pre-K,เตรียมอนุบาล,2024-01-01,2024-12-31,2027-05,120000,100,8,N,"KG near full (≈1,400/1,450 seats) – waitlist likely"
+KG-K1,KG,RAMA5,Thai Kindergarten programme,K1,อนุบาล 1,2023-01-01,2023-12-31,2027-05,135000,150,6,N,
+KG-K2,KG,RAMA5,Thai Kindergarten programme,K2,อนุบาล 2,2022-01-01,2022-12-31,2027-05,135000,150,3,N,
+KG-K3,KG,RAMA5,Thai Kindergarten programme,K3,อนุบาล 3,2021-01-01,2021-12-31,2027-05,140000,150,2,N,
+DLTS-NUR,DLTS,RAMA5,International (English National Curriculum),Nursery,Nursery,2023-09-01,2024-08-31,2027-08,380000,40,14,Y,
+DLTS-REC,DLTS,RAMA5,International (English National Curriculum),Reception,Reception,2022-09-01,2023-08-31,2027-08,420000,40,12,Y,
+DLTS-Y1,DLTS,RAMA5,International (English National Curriculum),Year 1,Year 1,2021-09-01,2022-08-31,2027-08,480000,44,10,Y,
+DLTS-Y2,DLTS,RAMA5,International (English National Curriculum),Year 2,Year 2,2020-09-01,2021-08-31,2027-08,480000,44,9,Y,
+DLTS-Y3,DLTS,RAMA5,International (English National Curriculum),Year 3,Year 3,2019-09-01,2020-08-31,2027-08,520000,44,7,Y,
+DLTS-Y4,DLTS,RAMA5,International (English National Curriculum),Year 4,Year 4,2018-09-01,2019-08-31,2027-08,520000,44,5,Y,Mid-year entry possible subject to assessment
+DLTS-Y5,DLTS,RAMA5,International (English National Curriculum),Year 5,Year 5,2017-09-01,2018-08-31,2027-08,560000,44,6,Y,
+DLTS-Y6,DLTS,RAMA5,International (English National Curriculum),Year 6,Year 6,2016-09-01,2017-08-31,2027-08,560000,44,4,Y,

@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "packageVersion": "1.10.0",
+  "knowledgeSchemaVersion": "1",
+  "client": "claude",
+  "scope": "project",
+  "files": {
+    "SKILL.md": "eaf3fe9a81046b8684dc9f388f6e6c67f8153a67b503f06b9669ff7cd9c66636",
+    "agents/openai.yaml": "a977259a715720ceb5495caaf7b26664e4f1659845a183b6b6d58dffa8ba6765",
+    "references/asr-test-set.md": "3643f6a07b551777554fc41e1ed3af48981b5bf6fd6ff131b0ae960016d8f94e",
+    "references/low-latency-previews.md": "cd914704eca342b40b2d5c4f2a8dea7b8ff3ba846d8bda99c72cd9764550c030",
+    "references/speech-to-speech.md": "05ce7ce4f668397d24b5c1dc27e44e06819cec2aefb651a3e2d6036326494d2d"
+  }
+}

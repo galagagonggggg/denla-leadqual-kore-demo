@@ -1,0 +1,6 @@
+﻿registration_id,event_id,lead_id,parent_name,attendees,registered_via,registered_at,attendance,checked_in_at
+REG-0001,EVT-2611-ST28,D13-L-00104,ศิริพร แก้วมณี,2,Walk-in,2026-11-28 09:20,Attended,2026-11-28 09:25
+REG-0002,EVT-2611-ST28,D13-L-00106,Sarah Kim,2,Kru Ja (phone),2026-11-23 16:00,No-show,
+REG-0003,EVT-2611-ST28,D13-L-00105,อนันต์ พูลสวัสดิ์,1,Kru Ja (phone),2026-11-24 10:30,No-show,
+REG-0004,EVT-2612-ST12,D13-L-00101,มาลี จันทร์เพ็ญ,2,Kru Ja (phone),2026-11-30 11:00,Registered,
+REG-0005,EVT-2612-ST12,D13-L-00103,James O'Connor,1,Email,2026-11-29 08:10,Registered,

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "packageVersion": "1.10.0",
+  "knowledgeSchemaVersion": "1",
+  "client": "claude",
+  "scope": "project",
+  "files": {
+    "SKILL.md": "afb24cb15e199bb4a624484d973f072309f65b6472300ac89463127639e3d622",
+    "agents/openai.yaml": "60223965e4ce0f7fc21dc9c5cc6df7cbe51c575796c3e09c51a96e510e933896",
+    "references/context-limits.md": "a3f51a472d27c41b4f037f90ce86f7cc0e1bcbb7a9c1c053bd014f0aa190c833"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "packageVersion": "1.10.0",
+  "knowledgeSchemaVersion": "1",
+  "client": "claude",
+  "scope": "project",
+  "files": {
+    "SKILL.md": "3b681d371f3be741da94dfd4142d1ba709f1d22ecda2eb334b79ab75c114b8cb",
+    "agents/openai.yaml": "8e017330ffe2e9419cefe92913558a2ed2b0c18eb110b4f7e1542ba48b85b14a",
+    "references/speed-checklist.md": "a36d8f81d397dc2cc44c207b8b16cc0cb878e2562a980237c26a55bd5eba71bc"
+  }
+}

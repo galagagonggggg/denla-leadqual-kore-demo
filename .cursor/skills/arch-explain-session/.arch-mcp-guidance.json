@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "packageVersion": "1.10.0",
+  "knowledgeSchemaVersion": "1",
+  "client": "claude",
+  "scope": "project",
+  "files": {
+    "SKILL.md": "5b9ca5e65e6ff406e2950129cac058a4784634095df4736320043e3dd46dd4b3",
+    "agents/openai.yaml": "52f5c9d90520bcbe3b4f2d9006c0a86edc41e0f88817c243bf86edf592870f1b",
+    "references/layers.md": "31ff1c850ddb4e8466c97d59ae19d0b1767b03a033b004d9818e23b92162cb22",
+    "references/transparency-map.md": "480fea7da920cb76ab4978f89472a2b76ed7055216e25adb3d9e4fc9904e0296",
+    "references/worked-example.md": "f40bdcfb93c229903e27dd62bbdf3b526e604712e62e19be4905af99846de978"
+  }
+}
