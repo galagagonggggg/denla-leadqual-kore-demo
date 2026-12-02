@@ -103,6 +103,10 @@ def canonicalize_district(district: Optional[str]) -> str:
         return DISTRICT_ALIASES[raw]
     if compact in DISTRICT_ALIASES:
         return DISTRICT_ALIASES[compact]
+    # Callers often append the province ("บางกรวย นนทบุรี", "Bang Phlat Bangkok").
+    for alias in sorted(DISTRICT_ALIASES, key=len, reverse=True):
+        if alias in raw:
+            return DISTRICT_ALIASES[alias]
     return raw
 
 

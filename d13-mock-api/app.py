@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import asyncio
 import os
 import time
 from datetime import datetime
@@ -46,6 +47,18 @@ templates = Jinja2Templates(directory=str(ROOT / "templates"))
 
 _db = connect()
 seed(_db)
+
+# Sync handlers run in a threadpool on one shared connection; next_id + INSERT
+# is not atomic, so parallel tool calls would otherwise mint duplicate ids.
+_write_lock = asyncio.Lock()
+
+
+@app.middleware("http")
+async def serialize_writes(request: Request, call_next):
+    if request.method in ("GET", "HEAD", "OPTIONS"):
+        return await call_next(request)
+    async with _write_lock:
+        return await call_next(request)
 
 
 def bangkok_now_str() -> str:
